@@ -1,4 +1,6 @@
 # Agent Context API
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dacode-dev-agent-context-api-2be5440c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dacode-dev-agent-context-api-2be5440c)
+
 
 A small paid API for coding agents that need a deterministic context preflight before sending repository text to an LLM. It counts GPT-family tokens, applies an optional model-aware budget, and redacts likely credentials.
 
